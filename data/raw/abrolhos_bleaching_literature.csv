@@ -1,0 +1,26 @@
+year,month,bleaching_obs,source
+2015,3,None,Baseline monitoring (pre-El Nino)
+2015,9,None,Austral winter control
+2016,3,Moderate,Teixeira et al. (2019) / GCBD 2016 event
+2016,4,Moderate,Teixeira et al. (2019) / GCBD 2016 event
+2016,9,None,Post-event recovery survey
+2017,3,None,Annual reef monitoring
+2017,9,None,Austral winter control
+2018,3,None,Annual reef monitoring
+2018,9,None,Austral winter control
+2019,3,Severe,Duarte et al. (2020) - 2019 Abrolhos heatwave
+2019,4,Severe,Duarte et al. (2020) - 2019 Abrolhos heatwave
+2019,5,Moderate,Duarte et al. (2020) - late autumn survey
+2019,9,None,Austral winter control
+2020,3,Moderate,NOAA CRW / South Atlantic 2020 thermal event
+2020,4,Moderate,NOAA CRW / South Atlantic 2020 thermal event
+2021,3,None,La Nina neutral summer survey
+2021,9,None,Austral winter control
+2022,3,None,Annual reef monitoring
+2022,9,None,Austral winter control
+2023,3,None,Pre-2023/24 El Nino survey
+2023,9,None,Austral winter control
+2024,3,Severe,NOAA CRW 2024 South Atlantic bleaching alert
+2024,4,Severe,NOAA CRW 2024 South Atlantic bleaching alert
+2024,9,None,Austral winter control
+2025,3,Moderate,Late summer thermal anomaly survey
